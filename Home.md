@@ -1,15 +1,15 @@
 ## Welcome to the Wiki of the Experience Sampling Methodology Item Repository!
 
-**Current version: 1.1.9**
+**Current version: 1.1.10**
 
 Recent changes: 
 * Added disclaimer, welcome tab, acknowledgments
 
 **Key Features**
 
-The items from the repository can be searched and selected by one of the following attributes:
+The items from the repository can be searched and selected by one or all of the following attributes:
 * Item ID
-* Wording in original language
+* Wording in the original language
 * English wording
 * Item description
 * Data set of origin
